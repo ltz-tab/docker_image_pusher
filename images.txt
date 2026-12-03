@@ -1,1 +1,1 @@
-php:8-apache
+ghcr.io/google/cadvisor:v0.61.1
