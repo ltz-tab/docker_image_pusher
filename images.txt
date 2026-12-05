@@ -1,1 +1,12 @@
 ghcr.io/google/cadvisor:v0.61.1
+docker.io/bats/bats:1.14.0
+docker.io/grafana/grafana:13.3.2-distroless
+quay.io/kiwigrid/k8s-sidecar:2.14.3
+quay.io/prometheus/alertmanager:v0.35.1
+quay.io/prometheus/node-exporter:v1.13.1-distroless
+quay.io/prometheus-operator/prometheus-config-reloader:v0.95.2
+quay.io/prometheus-operator/prometheus-operator:v0.95.2
+quay.io/prometheus/prometheus:v3.16.0-distroless
+registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.20.0
+redis:7.4-alpine
+oliver006/redis_exporter:v1.67.0
