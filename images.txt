@@ -1,3 +1,1 @@
-registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.20.0
-redis:7.4-alpine
-oliver006/redis_exporter:v1.67.0
+registry.k8s.io/sig-storage/nfs-subdir-external-provisioner
